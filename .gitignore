@@ -1,7 +1,7 @@
 # .vscode/
 node_modules/
 bower_components/
-dist/
+# dist/ 已包含预编译产物（Electron 14 升级版，构建环境老不再构建）
 OutApp/
 .electron/
 package-lock.json
